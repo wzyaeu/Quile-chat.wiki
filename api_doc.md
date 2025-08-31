@@ -8,7 +8,9 @@
 
 ## 系统类 API
 
-### 测试连通性 /api/
+### 测试连通性
+
+**路径**：/api/
 
 **介绍**：测试与服务器是否可以连接，亦可以检测是否为 quile-chat 服务器。
 
@@ -24,7 +26,9 @@
 
 ## 用户类 API
 
-### 注册用户 /api/user/register/
+### 注册用户
+
+**路径**：/api/user/register/
 
 **介绍**：注册新的用户。
 
@@ -44,7 +48,9 @@
 | (root) | data | 返回数据 | None   | None                         |
 | (root) | msg  | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 登录用户 /api/user/login/
+### 登录用户
+
+**路径**：/api/user/login/
 
 **介绍**：登录用户，获取 token。
 
@@ -66,7 +72,9 @@
 | data   | token | 当前 token | String | -                            |
 | (root) | msg   | 信息       | String | [msgSC](resources/returnmsg) |
 
-### 用户信息 /api/user/info/
+### 用户信息
+
+**路径**：/api/user/info/
 
 **介绍**：获取用户信息，可在聊天中根据用户名获取用户信息
 
@@ -86,7 +94,9 @@
 | data   | name | 名称     | String | -                            |
 | (root) | msg  | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 已加入聊天信息 /api/user/joinchat/
+### 已加入聊天信息
+
+**路径**：/api/user/joinchat/
 
 **介绍**：获取用户已加入聊天的信息
 
@@ -106,7 +116,9 @@
 | data[Any] | name | 聊天名称 | String | -                            |
 | (root)    | msg  | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 刷新令牌 /api/user/refreshtoken/
+### 刷新令牌
+
+**路径**：/api/user/refreshtoken/
 
 **介绍**：刷新用户令牌
 
@@ -125,7 +137,9 @@
 | data   | token | 新 token | String | -                            |
 | (root) | msg   | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 生成 otp 密钥 /api/user/otp/generated
+### 生成 otp 密钥
+
+**路径**：/api/user/otp/generated
 
 **介绍**：生成用户的 otp 密钥
 
@@ -145,7 +159,9 @@
 | data   | key  | otpkey 为 TOTP 密钥，`interval`=`30`、`digits`=`6` | String | -                            |
 | (root) | msg  | 信息                                               | String | [msgSC](resources/returnmsg) |
 
-### 验证 otp 密钥 /api/user/otp/generated
+### 验证 otp 密钥
+
+**路径**：/api/user/otp/generated
 
 **介绍**：验证上一接口的 otp 密钥，成为这个用户的 otp 密钥
 
@@ -164,7 +180,9 @@
 | (root) | data | 返回数据 | None   | None                         |
 | (root) | msg  | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 清除 otp 密钥 /api/user/otp/clear
+### 清除 otp 密钥
+
+**路径**：/api/user/otp/clear
 
 **介绍**：清除用户的 otp 密钥
 
@@ -185,7 +203,9 @@
 
 ## 聊天类 API
 
-### 添加聊天 /api/chat/add
+### 添加聊天
+
+**路径**：/api/chat/add
 
 **介绍**：添加新的聊天
 
@@ -206,7 +226,9 @@
 | data   | chatid | 聊天编号 | String | -                            |
 | (root) | msg    | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 加入聊天 /api/chat/join
+### 加入聊天 n
+
+**路径**：/api/chat/joi
 
 **介绍**：加入到聊天内
 
@@ -226,7 +248,9 @@
 | (root) | data | 返回数据 | None   | None                         |
 | (root) | msg  | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 用户列表 /api/chat/{chatid}/user/list
+### 用户列表
+
+**路径**：/api/chat/{chatid}/user/list
 
 **介绍**：房间内的用户列表
 
@@ -253,7 +277,9 @@
 | data[Any] | jointime | 用户加入时间 | Number | -                            |
 | (root)    | msg      | 信息         | String | [msgSC](resources/returnmsg) |
 
-### 发送聊天消息 /api/chat/{chatid}/chat/send
+### 发送聊天消息
+
+**路径**：/api/chat/{chatid}/chat/send
 
 **介绍**：房间内发送聊天消息
 
@@ -281,7 +307,9 @@
 | (root) | data | 返回数据 | None   | None                         |
 | (root) | msg  | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 获取聊天消息 /api/chat/{chatid}/chat/get
+### 获取聊天消息
+
+**路径**：/api/chat/{chatid}/chat/get
 
 **介绍**：获取聊天信息
 
@@ -357,7 +385,9 @@
 | data[Any] - content | user     | 设置等级的用户的用户名   | String | -        |
 | data[Any] - content | reactive | 被设置等级的用户的用户名 | String | -        |
 
-### 获取文件 /api/chat/{chatid}/chat/getfile
+### 获取文件
+
+**路径**：/api/chat/{chatid}/chat/getfile
 
 **介绍**：获取文件
 
@@ -376,7 +406,9 @@
 
 **返回**：文件数据(`rb`方式读取)
 
-### 撤销聊天消息 /api/chat/{chatid}/chat/retract
+### 撤销聊天消息
+
+**路径**：/api/chat/{chatid}/chat/retract
 
 **介绍**：撤销自己的聊天信息
 
@@ -401,7 +433,9 @@
 | (root) | data | 返回数据 | None   | None                         |
 | (root) | msg  | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 修改等级 /api/chat/{chatid}/level/set
+### 修改等级
+
+**路径**：/api/chat/{chatid}/level/set
 
 **介绍**：修改其他人的等级（仅房主可用）
 
