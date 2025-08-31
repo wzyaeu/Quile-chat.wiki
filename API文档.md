@@ -16,11 +16,11 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | String | chatapihost              |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | String | chatapihost             |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
 # 用户类 API
 
@@ -40,11 +40,11 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | None   | None                     |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | None   | None                    |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
 ## 登录用户
 
@@ -63,12 +63,12 @@
 
 **返回**：
 
-| 位置   | 字段  | 说明       | 类型   | 成功返回                 |
-| ------ | ----- | ---------- | ------ | ------------------------ |
-| (root) | code  | 状态码     | Number | 200                      |
-| (root) | data  | 返回数据   | object | Object                   |
-| data   | token | 当前 token | String | -                        |
-| (root) | msg   | 信息       | String | [msgSC](resources#msgSC) |
+| 位置   | 字段  | 说明       | 类型   | 成功返回                |
+| ------ | ----- | ---------- | ------ | ----------------------- |
+| (root) | code  | 状态码     | Number | 200                     |
+| (root) | data  | 返回数据   | object | Object                  |
+| data   | token | 当前 token | String | -                       |
+| (root) | msg   | 信息       | String | [msgSC](实用资料#msgSC) |
 
 ## 用户信息
 
@@ -84,19 +84,19 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | object | Object                   |
-| data   | user | 用户名   | String | -                        |
-| data   | name | 名称     | String | -                        |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | object | Object                  |
+| data   | user | 用户名   | String | -                       |
+| data   | name | 名称     | String | -                       |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
-## 已加入聊天信息
+## 已加入聊天
 
 **路径**：/api/user/joinchat/
 
-**介绍**：获取用户已加入聊天的信息
+**介绍**：获取用户已加入的聊天
 
 **Body**：
 
@@ -106,13 +106,13 @@
 
 **返回**：
 
-| 位置      | 字段 | 说明     | 类型   | 成功返回                 |
-| --------- | ---- | -------- | ------ | ------------------------ |
-| (root)    | code | 状态码   | Number | 200                      |
-| (root)    | data | 返回数据 | array  | Array                    |
-| data[Any] | id   | 聊天 id  | String | -                        |
-| data[Any] | name | 聊天名称 | String | -                        |
-| (root)    | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置      | 字段 | 说明     | 类型   | 成功返回                |
+| --------- | ---- | -------- | ------ | ----------------------- |
+| (root)    | code | 状态码   | Number | 200                     |
+| (root)    | data | 返回数据 | array  | Array                   |
+| data[Any] | id   | 聊天 id  | String | -                       |
+| data[Any] | name | 聊天名称 | String | -                       |
+| (root)    | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
 ## 刷新令牌
 
@@ -128,12 +128,12 @@
 
 **返回**：
 
-| 位置   | 字段  | 说明     | 类型   | 成功返回                 |
-| ------ | ----- | -------- | ------ | ------------------------ |
-| (root) | code  | 状态码   | Number | 200                      |
-| (root) | data  | 返回数据 | object | Object                   |
-| data   | token | 新 token | String | -                        |
-| (root) | msg   | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段  | 说明     | 类型   | 成功返回                |
+| ------ | ----- | -------- | ------ | ----------------------- |
+| (root) | code  | 状态码   | Number | 200                     |
+| (root) | data  | 返回数据 | object | Object                  |
+| data   | token | 新 token | String | -                       |
+| (root) | msg   | 信息     | String | [msgSC](实用资料#msgSC) |
 
 ## 生成 otp 密钥
 
@@ -150,12 +150,12 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明                                               | 类型   | 成功返回                 |
-| ------ | ---- | -------------------------------------------------- | ------ | ------------------------ |
-| (root) | code | 状态码                                             | Number | 200                      |
-| (root) | data | 返回数据                                           | object | Object                   |
-| data   | key  | otpkey 为 TOTP 密钥，`interval`=`30`、`digits`=`6` | String | -                        |
-| (root) | msg  | 信息                                               | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明                                               | 类型   | 成功返回                |
+| ------ | ---- | -------------------------------------------------- | ------ | ----------------------- |
+| (root) | code | 状态码                                             | Number | 200                     |
+| (root) | data | 返回数据                                           | object | Object                  |
+| data   | key  | otpkey 为 TOTP 密钥，`interval`=`30`、`digits`=`6` | String | -                       |
+| (root) | msg  | 信息                                               | String | [msgSC](实用资料#msgSC) |
 
 ## 验证 otp 密钥
 
@@ -172,11 +172,11 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | None   | None                     |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | None   | None                    |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
 ## 清除 otp 密钥
 
@@ -186,18 +186,18 @@
 
 **Body**：
 
-| 字段   | 说明            | 类型   | 必选 | 备注 |
-| ------ | --------------- | ------ | ---- | ---- |
-| token  | 用户 token      | String | 必选 |      |
-| otpkey | 用户的 otp 密钥 | String | 必选 |      |
+| 字段    | 说明                  | 类型   | 必选 | 备注 |
+| ------- | --------------------- | ------ | ---- | ---- |
+| token   | 用户 token            | String | 必选 |      |
+| otpcode | 用户当前的 otp 验证码 | String | 必选 |      |
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | None   | None                     |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | None   | None                    |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
 # 聊天类 API
 
@@ -205,7 +205,7 @@
 
 **路径**：/api/chat/add
 
-**介绍**：添加新的聊天，添加后默认成为房间的[房主](resources#房主)
+**介绍**：添加新的聊天，添加后默认成为房间的[房主](实用资料#房主)
 
 **Body**：
 
@@ -217,18 +217,18 @@
 
 **返回**：
 
-| 位置   | 字段   | 说明     | 类型   | 成功返回                 |
-| ------ | ------ | -------- | ------ | ------------------------ |
-| (root) | code   | 状态码   | Number | 200                      |
-| (root) | data   | 返回数据 | Object | Object                   |
-| data   | chatid | 聊天编号 | String | -                        |
-| (root) | msg    | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段   | 说明     | 类型   | 成功返回                |
+| ------ | ------ | -------- | ------ | ----------------------- |
+| (root) | code   | 状态码   | Number | 200                     |
+| (root) | data   | 返回数据 | Object | Object                  |
+| data   | chatid | 聊天编号 | String | -                       |
+| (root) | msg    | 信息     | String | [msgSC](实用资料#msgSC) |
 
 ## 加入聊天
 
 **路径**：/api/chat/join
 
-**介绍**：加入到聊天内，加入后默认成为房间的[访客](resources#访客)
+**介绍**：加入到聊天内，加入后默认成为房间的[访客](实用资料#访客)
 
 **Body**：
 
@@ -240,11 +240,11 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | None   | None                     |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | None   | None                    |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
 ## 用户列表
 
@@ -266,14 +266,14 @@
 
 **返回**：
 
-| 位置      | 字段     | 说明                                     | 类型   | 成功返回                 |
-| --------- | -------- | ---------------------------------------- | ------ | ------------------------ |
-| (root)    | code     | 状态码                                   | Number | 200                      |
-| (root)    | data     | 用户列表                                 | Object | Object                   |
-| data[Any] | user     | 用户编号                                 | String | -                        |
-| data[Any] | level    | 用户等级，详情可见[资料](resources#等级) | String | -                        |
-| data[Any] | jointime | 用户加入时间                             | Number | -                        |
-| (root)    | msg      | 信息                                     | String | [msgSC](resources#msgSC) |
+| 位置      | 字段     | 说明                                    | 类型   | 成功返回                |
+| --------- | -------- | --------------------------------------- | ------ | ----------------------- |
+| (root)    | code     | 状态码                                  | Number | 200                     |
+| (root)    | data     | 用户列表                                | Object | Object                  |
+| data[Any] | user     | 用户编号                                | String | -                       |
+| data[Any] | level    | 用户等级，详情可见[资料](实用资料#等级) | String | -                       |
+| data[Any] | jointime | 用户加入时间                            | Number | -                       |
+| (root)    | msg      | 信息                                    | String | [msgSC](实用资料#msgSC) |
 
 ## 发送聊天消息
 
@@ -299,11 +299,11 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | None   | None                     |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | None   | None                    |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
 ## 获取聊天消息
 
@@ -327,16 +327,16 @@
 
 **返回**：
 
-| 位置      | 字段    | 说明                                                                  | 类型   | 成功返回                 |
-| --------- | ------- | --------------------------------------------------------------------- | ------ | ------------------------ |
-| (root)    | code    | 状态码                                                                | Number | 200                      |
-| (root)    | data    | 消息列表                                                              | Object | Object                   |
-| data[Any] | type    | 消息类型，`0`为普通消息、`1`为引用消息、`2`为文件消息、`-1`为提示消息 | String | -                        |
-| data[Any] | id      | 消息编号                                                              | String | -                        |
-| data[Any] | sender  | 发送者编号                                                            | String | -                        |
-| data[Any] | time    | 发送时间                                                              | Number | -                        |
-| data[Any] | content | 消息内容间                                                            | Number | -                        |
-| (root)    | msg     | 信息                                                                  | String | [msgSC](resources#msgSC) |
+| 位置      | 字段    | 说明                                                                  | 类型   | 成功返回                |
+| --------- | ------- | --------------------------------------------------------------------- | ------ | ----------------------- |
+| (root)    | code    | 状态码                                                                | Number | 200                     |
+| (root)    | data    | 消息列表                                                              | Object | Object                  |
+| data[Any] | type    | 消息类型，`0`为普通消息、`1`为引用消息、`2`为文件消息、`-1`为提示消息 | String | -                       |
+| data[Any] | id      | 消息编号                                                              | String | -                       |
+| data[Any] | sender  | 发送者编号                                                            | String | -                       |
+| data[Any] | time    | 发送时间                                                              | Number | -                       |
+| data[Any] | content | 消息内容间                                                            | Number | -                       |
+| (root)    | msg     | 信息                                                                  | String | [msgSC](实用资料#msgSC) |
 
 **`type`为 0 时的返回**：
 
@@ -425,17 +425,17 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | None   | None                     |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | None   | None                    |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
 
 ## 修改等级
 
 **路径**：/api/chat/{chatid}/level/set
 
-**介绍**：修改其他人的等级，只有[管理](resources#管理)及更高等级可修改，不可以修改自己的等级，低等级不能修改高等级，不能修改[房主](resources#房主)的等级。
+**介绍**：修改其他人的等级，只有[管理](实用资料#管理)及更高等级可修改，不可以修改自己的等级，低等级不能修改高等级，不能修改[房主](实用资料#房主)的等级。
 
 **路径参数**：
 
@@ -445,16 +445,16 @@
 
 **Body**：
 
-| 字段  | 说明                     | 类型   | 必选 | 备注                                      |
-| ----- | ------------------------ | ------ | ---- | ----------------------------------------- |
-| token | 用户 token               | String | 必选 |                                           |
-| user  | 被修改等级的用户的用户名 | String | 必选 |                                           |
-| level | 目标等级                 | String | 必选 | 可为[所有等级](resources#等级)的名称/数值 |
+| 字段  | 说明                     | 类型   | 必选 | 备注                                     |
+| ----- | ------------------------ | ------ | ---- | ---------------------------------------- |
+| token | 用户 token               | String | 必选 |                                          |
+| user  | 被修改等级的用户的用户名 | String | 必选 |                                          |
+| level | 目标等级                 | String | 必选 | 可为[所有等级](实用资料#等级)的名称/数值 |
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                 |
-| ------ | ---- | -------- | ------ | ------------------------ |
-| (root) | code | 状态码   | Number | 200                      |
-| (root) | data | 返回数据 | None   | None                     |
-| (root) | msg  | 信息     | String | [msgSC](resources#msgSC) |
+| 位置   | 字段 | 说明     | 类型   | 成功返回                |
+| ------ | ---- | -------- | ------ | ----------------------- |
+| (root) | code | 状态码   | Number | 200                     |
+| (root) | data | 返回数据 | None   | None                    |
+| (root) | msg  | 信息     | String | [msgSC](实用资料#msgSC) |
