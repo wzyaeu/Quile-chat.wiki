@@ -226,7 +226,7 @@
 | data   | chatid | 聊天编号 | String | -                            |
 | (root) | msg    | 信息     | String | [msgSC](resources/returnmsg) |
 
-### 加入聊天 n
+### 加入聊天
 
 **路径**：/api/chat/joi
 
