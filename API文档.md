@@ -16,11 +16,13 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                |
-| ------ | ---- | -------- | ------ | ----------------------- |
-| (root) | code | 状态码   | Number | 200                     |
-| (root) | data | 返回数据 | String | chatapihost             |
-| (root) | msg  | 信息     | String | [msgSC](相关资料#msgSC) |
+| 位置   | 字段    | 说明       | 类型   | 成功返回                |
+| ------ | ------- | ---------- | ------ | ----------------------- |
+| (root) | code    | 状态码     | Number | 200                     |
+| (root) | data    | 返回数据   | object | Object                  |
+| data   | host    | 认证服务器 | String | chatapihost             |
+| data   | version | 服务器版本 | String | -                       |
+| (root) | msg     | 信息       | String | [msgSC](相关资料#msgSC) |
 
 # 用户类 API
 
