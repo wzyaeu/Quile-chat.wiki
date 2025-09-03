@@ -19,7 +19,7 @@
 | 位置   | 字段    | 说明       | 类型   | 成功返回                |
 | ------ | ------- | ---------- | ------ | ----------------------- |
 | (root) | code    | 状态码     | Number | 200                     |
-| (root) | data    | 返回数据   | object | Object                  |
+| (root) | data    | 返回数据   | Object | Object                  |
 | data   | host    | 认证服务器 | String | chatapihost             |
 | data   | version | 服务器版本 | String | -                       |
 | (root) | msg     | 信息       | String | [msgSC](相关资料#msgSC) |
@@ -68,7 +68,7 @@
 | 位置   | 字段  | 说明       | 类型   | 成功返回                |
 | ------ | ----- | ---------- | ------ | ----------------------- |
 | (root) | code  | 状态码     | Number | 200                     |
-| (root) | data  | 返回数据   | object | Object                  |
+| (root) | data  | 返回数据   | Object | Object                  |
 | data   | token | 当前 token | String | -                       |
 | (root) | msg   | 信息       | String | [msgSC](相关资料#msgSC) |
 
@@ -86,35 +86,16 @@
 
 **返回**：
 
-| 位置   | 字段 | 说明     | 类型   | 成功返回                |
-| ------ | ---- | -------- | ------ | ----------------------- |
-| (root) | code | 状态码   | Number | 200                     |
-| (root) | data | 返回数据 | object | Object                  |
-| data   | user | 用户名   | String | -                       |
-| data   | name | 名称     | String | -                       |
-| (root) | msg  | 信息     | String | [msgSC](相关资料#msgSC) |
-
-## 已加入聊天
-
-**路径**：/api/user/joinchat/
-
-**介绍**：获取用户已加入的聊天
-
-**Body**：
-
-| 字段  | 说明       | 类型   | 必选 | 备注 |
-| ----- | ---------- | ------ | ---- | ---- |
-| token | 用户 token | String | 必选 |      |
-
-**返回**：
-
-| 位置      | 字段 | 说明     | 类型   | 成功返回                |
-| --------- | ---- | -------- | ------ | ----------------------- |
-| (root)    | code | 状态码   | Number | 200                     |
-| (root)    | data | 返回数据 | array  | Array                   |
-| data[Any] | id   | 聊天 id  | String | -                       |
-| data[Any] | name | 聊天名称 | String | -                       |
-| (root)    | msg  | 信息     | String | [msgSC](相关资料#msgSC) |
+| 位置                 | 字段     | 说明           | 类型   | 成功返回                |
+| -------------------- | -------- | -------------- | ------ | ----------------------- |
+| (root)               | code     | 状态码         | Number | 200                     |
+| (root)               | data     | 返回数据       | Object | Object                  |
+| data                 | user     | 用户名         | String | -                       |
+| data                 | name     | 名称           | String | -                       |
+| data                 | joinlist | 加入房间的列表 | List   | -                       |
+| data - joinlist[Any] | id       | 房间编号       | String | -                       |
+| data - joinlist[Any] | name     | 房间名称       | String | -                       |
+| (root)               | msg      | 信息           | String | [msgSC](相关资料#msgSC) |
 
 ## 刷新令牌
 
@@ -133,7 +114,7 @@
 | 位置   | 字段  | 说明     | 类型   | 成功返回                |
 | ------ | ----- | -------- | ------ | ----------------------- |
 | (root) | code  | 状态码   | Number | 200                     |
-| (root) | data  | 返回数据 | object | Object                  |
+| (root) | data  | 返回数据 | Object | Object                  |
 | data   | token | 新 token | String | -                       |
 | (root) | msg   | 信息     | String | [msgSC](相关资料#msgSC) |
 
@@ -155,7 +136,7 @@
 | 位置   | 字段 | 说明                                               | 类型   | 成功返回                |
 | ------ | ---- | -------------------------------------------------- | ------ | ----------------------- |
 | (root) | code | 状态码                                             | Number | 200                     |
-| (root) | data | 返回数据                                           | object | Object                  |
+| (root) | data | 返回数据                                           | Object | Object                  |
 | data   | key  | otpkey 为 TOTP 密钥，`interval`=`30`、`digits`=`6` | String | -                       |
 | (root) | msg  | 信息                                               | String | [msgSC](相关资料#msgSC) |
 
